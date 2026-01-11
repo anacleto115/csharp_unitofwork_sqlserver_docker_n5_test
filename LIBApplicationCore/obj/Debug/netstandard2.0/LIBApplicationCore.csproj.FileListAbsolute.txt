@@ -1,0 +1,13 @@
+C:\Users\Ñ\Desktop\N5Test\LIBApplicationCore\bin\Debug\netstandard2.0\LIBApplicationCore.deps.json
+C:\Users\Ñ\Desktop\N5Test\LIBApplicationCore\bin\Debug\netstandard2.0\LIBApplicationCore.dll
+C:\Users\Ñ\Desktop\N5Test\LIBApplicationCore\bin\Debug\netstandard2.0\LIBApplicationCore.pdb
+C:\Users\Ñ\Desktop\N5Test\LIBApplicationCore\bin\Debug\netstandard2.0\LIBDomainContext.dll
+C:\Users\Ñ\Desktop\N5Test\LIBApplicationCore\bin\Debug\netstandard2.0\LIBDomainContext.pdb
+C:\Users\Ñ\Desktop\N5Test\LIBApplicationCore\obj\Debug\netstandard2.0\LIBApplicationCore.csproj.AssemblyReference.cache
+C:\Users\Ñ\Desktop\N5Test\LIBApplicationCore\obj\Debug\netstandard2.0\LIBApplicationCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ñ\Desktop\N5Test\LIBApplicationCore\obj\Debug\netstandard2.0\LIBApplicationCore.AssemblyInfoInputs.cache
+C:\Users\Ñ\Desktop\N5Test\LIBApplicationCore\obj\Debug\netstandard2.0\LIBApplicationCore.AssemblyInfo.cs
+C:\Users\Ñ\Desktop\N5Test\LIBApplicationCore\obj\Debug\netstandard2.0\LIBApplicationCore.csproj.CoreCompileInputs.cache
+C:\Users\Ñ\Desktop\N5Test\LIBApplicationCore\obj\Debug\netstandard2.0\LIBApplicationCore.csproj.CopyComplete
+C:\Users\Ñ\Desktop\N5Test\LIBApplicationCore\obj\Debug\netstandard2.0\LIBApplicationCore.dll
+C:\Users\Ñ\Desktop\N5Test\LIBApplicationCore\obj\Debug\netstandard2.0\LIBApplicationCore.pdb

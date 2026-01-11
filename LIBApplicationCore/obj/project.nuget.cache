@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "oLoMsHLYJsR99mGq5JVHFr9/dLaaDeaTkFN8qnpsw5XNurZ2yWmxQWK7sqwiCQWxnVjRSIO7q9s+QJreDOfvXA==",
+  "success": true,
+  "projectFilePath": "E:\\Others\\Others\\N5Test\\LIBApplicationCore\\LIBApplicationCore.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Ñ\\.nuget\\packages\\microsoft.netcore.platforms\\1.1.0\\microsoft.netcore.platforms.1.1.0.nupkg.sha512",
+    "C:\\Users\\Ñ\\.nuget\\packages\\netstandard.library\\2.0.3\\netstandard.library.2.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,10 @@
+C:\Users\Ñ\Desktop\N5Test\LIBLogs\bin\Debug\netstandard2.0\LIBLogs.deps.json
+C:\Users\Ñ\Desktop\N5Test\LIBLogs\bin\Debug\netstandard2.0\LIBLogs.dll
+C:\Users\Ñ\Desktop\N5Test\LIBLogs\bin\Debug\netstandard2.0\LIBLogs.pdb
+C:\Users\Ñ\Desktop\N5Test\LIBLogs\obj\Debug\netstandard2.0\LIBLogs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ñ\Desktop\N5Test\LIBLogs\obj\Debug\netstandard2.0\LIBLogs.AssemblyInfoInputs.cache
+C:\Users\Ñ\Desktop\N5Test\LIBLogs\obj\Debug\netstandard2.0\LIBLogs.AssemblyInfo.cs
+C:\Users\Ñ\Desktop\N5Test\LIBLogs\obj\Debug\netstandard2.0\LIBLogs.csproj.CoreCompileInputs.cache
+C:\Users\Ñ\Desktop\N5Test\LIBLogs\obj\Debug\netstandard2.0\LIBLogs.dll
+C:\Users\Ñ\Desktop\N5Test\LIBLogs\obj\Debug\netstandard2.0\LIBLogs.pdb
+C:\Users\Ñ\Desktop\N5Test\LIBLogs\obj\Debug\netstandard2.0\LIBLogs.csproj.AssemblyReference.cache

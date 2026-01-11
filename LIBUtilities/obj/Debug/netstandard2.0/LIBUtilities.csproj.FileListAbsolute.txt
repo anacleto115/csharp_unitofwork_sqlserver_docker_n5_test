@@ -1,0 +1,10 @@
+C:\Users\Ñ\Desktop\N5Test\LIBUtilities\bin\Debug\netstandard2.0\LIBUtilities.deps.json
+C:\Users\Ñ\Desktop\N5Test\LIBUtilities\bin\Debug\netstandard2.0\LIBUtilities.dll
+C:\Users\Ñ\Desktop\N5Test\LIBUtilities\bin\Debug\netstandard2.0\LIBUtilities.pdb
+C:\Users\Ñ\Desktop\N5Test\LIBUtilities\obj\Debug\netstandard2.0\LIBUtilities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ñ\Desktop\N5Test\LIBUtilities\obj\Debug\netstandard2.0\LIBUtilities.AssemblyInfoInputs.cache
+C:\Users\Ñ\Desktop\N5Test\LIBUtilities\obj\Debug\netstandard2.0\LIBUtilities.AssemblyInfo.cs
+C:\Users\Ñ\Desktop\N5Test\LIBUtilities\obj\Debug\netstandard2.0\LIBUtilities.csproj.CoreCompileInputs.cache
+C:\Users\Ñ\Desktop\N5Test\LIBUtilities\obj\Debug\netstandard2.0\LIBUtilities.dll
+C:\Users\Ñ\Desktop\N5Test\LIBUtilities\obj\Debug\netstandard2.0\LIBUtilities.pdb
+C:\Users\Ñ\Desktop\N5Test\LIBUtilities\obj\Debug\netstandard2.0\LIBUtilities.csproj.AssemblyReference.cache

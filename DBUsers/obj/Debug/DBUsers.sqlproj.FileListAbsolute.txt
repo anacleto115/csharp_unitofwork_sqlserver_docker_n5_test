@@ -1,0 +1,6 @@
+C:\Users\Ñ\Desktop\N5Test\DBUsers\bin\Debug\DBUsers.dacpac
+C:\Users\Ñ\Desktop\N5Test\DBUsers\bin\Debug\DBUsers.dll
+C:\Users\Ñ\Desktop\N5Test\DBUsers\bin\Debug\DBUsers.pdb
+C:\Users\Ñ\Desktop\N5Test\DBUsers\obj\Debug\DBUsers.dll
+C:\Users\Ñ\Desktop\N5Test\DBUsers\obj\Debug\DBUsers.pdb
+C:\Users\Ñ\Desktop\N5Test\DBUsers\obj\Debug\DBUsers.sqlproj.AssemblyReference.cache

@@ -1,0 +1,10 @@
+C:\Users\Ñ\Desktop\N5Test\LIBDataCore\bin\Debug\netstandard2.0\LIBDataCore.deps.json
+C:\Users\Ñ\Desktop\N5Test\LIBDataCore\bin\Debug\netstandard2.0\LIBDataCore.dll
+C:\Users\Ñ\Desktop\N5Test\LIBDataCore\bin\Debug\netstandard2.0\LIBDataCore.pdb
+C:\Users\Ñ\Desktop\N5Test\LIBDataCore\obj\Debug\netstandard2.0\LIBDataCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ñ\Desktop\N5Test\LIBDataCore\obj\Debug\netstandard2.0\LIBDataCore.AssemblyInfoInputs.cache
+C:\Users\Ñ\Desktop\N5Test\LIBDataCore\obj\Debug\netstandard2.0\LIBDataCore.AssemblyInfo.cs
+C:\Users\Ñ\Desktop\N5Test\LIBDataCore\obj\Debug\netstandard2.0\LIBDataCore.csproj.CoreCompileInputs.cache
+C:\Users\Ñ\Desktop\N5Test\LIBDataCore\obj\Debug\netstandard2.0\LIBDataCore.dll
+C:\Users\Ñ\Desktop\N5Test\LIBDataCore\obj\Debug\netstandard2.0\LIBDataCore.pdb
+C:\Users\Ñ\Desktop\N5Test\LIBDataCore\obj\Debug\netstandard2.0\LIBDataCore.csproj.AssemblyReference.cache

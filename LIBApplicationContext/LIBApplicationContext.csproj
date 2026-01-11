@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Queries\EmployeesApplication.cs~RF2601213.TMP" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Confluent.Kafka" Version="1.8.2" />
+    <PackageReference Include="EntityFramework" Version="6.4.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LIBApplicationCore\LIBApplicationCore.csproj" />
+    <ProjectReference Include="..\LIBDataContext\LIBDataContext.csproj" />
+    <ProjectReference Include="..\LIBDataCore\LIBDataCore.csproj" />
+    <ProjectReference Include="..\LIBLogs\LIBLogs.csproj" />
+    <ProjectReference Include="..\LIBUtilities\LIBUtilities.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,13 @@
+C:\Users\Ñ\Desktop\N5Test\LIBDomainEntities\bin\Debug\netstandard2.0\LIBDomainEntities.deps.json
+C:\Users\Ñ\Desktop\N5Test\LIBDomainEntities\bin\Debug\netstandard2.0\LIBDomainEntities.dll
+C:\Users\Ñ\Desktop\N5Test\LIBDomainEntities\bin\Debug\netstandard2.0\LIBDomainEntities.pdb
+C:\Users\Ñ\Desktop\N5Test\LIBDomainEntities\bin\Debug\netstandard2.0\System.ComponentModel.DataAnnotations.dll
+C:\Users\Ñ\Desktop\N5Test\LIBDomainEntities\bin\Debug\netstandard2.0\System.ComponentModel.DataAnnotations.xml
+C:\Users\Ñ\Desktop\N5Test\LIBDomainEntities\obj\Debug\netstandard2.0\LIBDomainEntities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ñ\Desktop\N5Test\LIBDomainEntities\obj\Debug\netstandard2.0\LIBDomainEntities.AssemblyInfoInputs.cache
+C:\Users\Ñ\Desktop\N5Test\LIBDomainEntities\obj\Debug\netstandard2.0\LIBDomainEntities.AssemblyInfo.cs
+C:\Users\Ñ\Desktop\N5Test\LIBDomainEntities\obj\Debug\netstandard2.0\LIBDomainEntities.csproj.CoreCompileInputs.cache
+C:\Users\Ñ\Desktop\N5Test\LIBDomainEntities\obj\Debug\netstandard2.0\LIBDomainEntities.csproj.CopyComplete
+C:\Users\Ñ\Desktop\N5Test\LIBDomainEntities\obj\Debug\netstandard2.0\LIBDomainEntities.dll
+C:\Users\Ñ\Desktop\N5Test\LIBDomainEntities\obj\Debug\netstandard2.0\LIBDomainEntities.pdb
+C:\Users\Ñ\Desktop\N5Test\LIBDomainEntities\obj\Debug\netstandard2.0\LIBDomainEntities.csproj.AssemblyReference.cache

@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <DockerDefaultTargetOS>Windows</DockerDefaultTargetOS>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.11.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LIBApplicationContext\LIBApplicationContext.csproj" />
+    <ProjectReference Include="..\LIBApplicationCore\LIBApplicationCore.csproj" />
+    <ProjectReference Include="..\LIBDataContext\LIBDataContext.csproj" />
+    <ProjectReference Include="..\LIBDataCore\LIBDataCore.csproj" />
+    <ProjectReference Include="..\LIBDomainContext\LIBDomainContext.csproj" />
+    <ProjectReference Include="..\LIBDomainEntities\LIBDomainEntities.csproj" />
+    <ProjectReference Include="..\LIBLogs\LIBLogs.csproj" />
+    <ProjectReference Include="..\LIBServiceCore\LIBServiceCore.csproj" />
+    <ProjectReference Include="..\LIBUtilities\LIBUtilities.csproj" />
+  </ItemGroup>
+
+
+</Project>
